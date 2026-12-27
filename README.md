@@ -35,7 +35,8 @@ pip install git+https://github.com/Mustafa-elsherif/wahag
 The commands work inside a copy of this repository, because they read the record in `data/`:
 
 ```console
-$ wahag look GS07 2026-12-08
+$ wahag look GS07 2026-12-10
+GS07 burns on 2026-12-10: light 8.6, about 2373 K.
 $ wahag study
 $ wahag update
 ```
