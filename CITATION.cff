@@ -1,0 +1,13 @@
+cff-version: 1.2.0
+message: If you use Wahag or its record of flares, please cite it as below.
+title: "Wahag: gas flares of Egypt, followed in free satellite pictures since 2018"
+type: dataset
+authors:
+  - family-names: ElSherif
+    given-names: Mustafa
+version: 0.1.0
+date-released: 2026-12-27
+license: MIT
+repository-code: https://github.com/Mustafa-elsherif/wahag
+url: https://mustafa-elsherif.github.io/wahag/
+keywords: [gas flaring, flare gas, Sentinel-2, remote sensing, energy, Egypt]
