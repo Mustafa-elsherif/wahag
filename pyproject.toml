@@ -1,0 +1,54 @@
+[build-system]
+requires = ["hatchling"]
+build-backend = "hatchling.build"
+
+[project]
+name = "wahag"
+description = "Finds the gas flares of Egypt in free satellite pictures and shows where the gas is worth catching."
+readme = "README.md"
+requires-python = ">=3.12"
+license = "MIT"
+authors = [{ name = "Mustafa ElSherif" }]
+dynamic = ["version"]
+dependencies = [
+    "numpy>=2.0",
+    "rasterio>=1.4",
+]
+
+[project.urls]
+Homepage = "https://mustafa-elsherif.github.io/wahag/"
+Repository = "https://github.com/Mustafa-elsherif/wahag"
+
+[project.scripts]
+wahag = "wahag.__main__:main"
+
+[dependency-groups]
+dev = ["mypy>=1.13", "pytest>=8.3", "ruff>=0.8", "pillow>=11", "opencv-python-headless>=4.10"]
+
+[tool.hatch.version]
+path = "wahag/__init__.py"
+
+[tool.hatch.build.targets.wheel]
+packages = ["wahag"]
+
+[tool.ruff]
+line-length = 100
+target-version = "py312"
+
+[tool.ruff.lint]
+select = ["E", "F", "I", "B", "UP", "SIM", "RUF", "S", "PT", "N", "C4", "PTH", "DTZ"]
+ignore = ["RUF001", "RUF002", "RUF003", "S310"]
+
+[tool.ruff.lint.per-file-ignores]
+"tests/*" = ["S101", "S311"]
+
+[tool.mypy]
+strict = true
+packages = ["wahag"]
+
+[[tool.mypy.overrides]]
+module = ["rasterio.*"]
+ignore_missing_imports = true
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]
