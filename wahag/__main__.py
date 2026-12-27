@@ -85,6 +85,8 @@ def main() -> None:
     does.add_parser("update", help="add the months since the last one in the record")
     does.add_parser("study", help="which points reach most gas")
     given = parser.parse_args()
+    if not (record.DATA / "days.csv").exists():
+        sys.exit("The record is not here. Run wahag inside a copy of its repository.")
     if given.does == "look":
         look(given.place, given.day)
     elif given.does == "update":

@@ -9,7 +9,8 @@ from pathlib import Path
 
 from wahag.heat import Flame
 
-DATA = Path(__file__).resolve().parent.parent / "data"
+HERE = Path.cwd() / "data"  # an installed copy reads the record of the folder it is run in
+DATA = HERE if (HERE / "days.csv").exists() else Path(__file__).resolve().parent.parent / "data"
 KINDS = {"oil": "oil field", "gas": "gas plant", "plant": "refinery or export plant"}
 
 
