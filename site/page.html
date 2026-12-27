@@ -1,0 +1,51 @@
+<!doctype html>
+<html lang="{{lang}}" dir="{{dir}}">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self'; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>{{title}}</title>
+<meta name="description" content="{{plain_summary}}">
+<meta property="og:title" content="{{title}}">
+<meta property="og:description" content="{{plain_summary}}">
+<meta property="og:image" content="https://mustafa-elsherif.github.io/wahag/pictures/card.jpg">
+<meta property="og:url" content="{{home}}">
+<meta name="twitter:card" content="summary_large_image">
+<link rel="canonical" href="{{home}}">
+<link rel="alternate" hreflang="en" href="https://mustafa-elsherif.github.io/wahag/">
+<link rel="alternate" hreflang="ar" href="https://mustafa-elsherif.github.io/wahag/ar/">
+<link rel="icon" href="{{base}}mark.svg">
+<link rel="preload" href="{{base}}pictures/ground/egypt.webp" as="image">
+<link rel="stylesheet" href="{{base}}style.css">
+</head>
+<body data-base="{{base}}">
+<header class="wrap">
+<div class="name"><svg viewBox="0 0 32 32" aria-hidden="true"><path d="M16 2c1 6 10 9 10 17a10 10 0 0 1-20 0c0-5 4-6 5-11 2 1 4 4 4 6 1-4 2-7 1-12z" fill="#ff6a1a"/></svg>Wahag <span lang="ar">وهج</span></div>
+<a href="{{other}}">{{other_name}}</a>
+</header>
+<main>
+<div class="wrap">
+<div class="top"><h1>{{headline}}</h1><p>{{lead}}</p></div>
+<div class="tools" id="map">
+<div class="views" role="group" aria-label="{{views}}"><button value="egypt" aria-pressed="true">{{view_egypt}}</button><button value="desert" aria-pressed="false">{{view_desert}}</button><button value="suez" aria-pressed="false">{{view_suez}}</button><button value="delta" aria-pressed="false">{{view_delta}}</button></div>
+<ul class="key"><li><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="#ffb21a" stroke="#0a2a4c"/></svg>{{key_oil}}</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="6" fill="#ffe9ad" stroke="#0a2a4c"/></svg>{{key_gas}}</li><li><svg viewBox="0 0 16 16" aria-hidden="true"><circle cx="8" cy="8" r="5.5" fill="#123e66" stroke="#ffb21a" stroke-width="2.4"/></svg>{{key_plant}}</li><li>{{key_big}}</li></ul>
+</div>
+<div class="stage">
+<div class="map"><img src="{{base}}pictures/ground/egypt.webp" width="2200" height="1958" alt=""><svg viewBox="0 0 1000 890" role="img" aria-label="{{map_label}}"><defs><radialGradient id="halo"><stop offset="0" stop-color="#ff8a1a" stop-opacity=".85"/><stop offset=".45" stop-color="#ff7a1a" stop-opacity=".3"/><stop offset="1" stop-color="#ff6a1a" stop-opacity="0"/></radialGradient></defs></svg></div>
+<div class="sheet" aria-live="polite"><p>{{pick}}</p></div>
+<div class="time"><button id="play">{{play}}</button><input id="month" type="range" min="0" max="108" value="108" aria-label="{{slider}}"><output>{{year}}</output></div>
+</div>
+</div>
+<section class="wrap found"><div><h2>{{f2_h}}</h2><p>{{f2}}</p></div><figure><figcaption>{{f2_chart}}</figcaption>{{years_chart}}</figure></section>
+<section class="wrap groups"><h2>{{f3_h}}</h2><p>{{f1}}</p><p>{{f3}} {{hub_note}}</p>
+<div class="scroll"><table><thead><tr><th class="n">{{hub_rank}}</th><th>{{hub_where}}</th><th class="n">{{hub_flames}}</th><th class="n">{{hub_gas}}</th><th class="n">{{hub_mw}}</th><th class="n">{{hub_sum}}</th></tr></thead><tbody>{{rows}}</tbody></table></div></section>
+<section class="wrap found"><div><h2>{{tell_h}}</h2><p>{{tell}}</p></div><figure><figcaption>{{tell_chart}}</figcaption>{{ratio_chart}}</figure></section>
+<section class="wrap"><h2>{{sure_h}}</h2><ul class="sure">{{sure_list}}</ul></section>
+<div class="who"><div class="wrap"><h2>{{who_h}}</h2><div><p>{{who}}</p><div class="links"><a href="{{base}}data/days.csv">{{data}}</a><a href="{{code_url}}">{{code}}</a><a href="https://www.linkedin.com/in/mustafa-elsherif-77b74729a">{{contact}}</a></div></div></div></div>
+</main>
+<footer class="wrap">{{foot}}</footer>
+<script id="say" type="application/json">{{say}}</script>
+<script type="module" src="{{base}}page.js"></script>
+</body>
+</html>
